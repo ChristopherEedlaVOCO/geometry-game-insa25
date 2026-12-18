@@ -1,6 +1,6 @@
 # CI kontrollimine | Katse | Oodatav tulemus | Tegelik tulemus | Selgitus | 
+# |-------|-----------------|-----------------|----------| 
 
-|-------|-----------------|-----------------|----------| 
 | Korrektne programm | Õnnestub (exit 0) | Õnnestub (exit 0) | Kõik sammud läbitakse, väljund `Geometry Game is running!`. | 
 | Süntaksiviga | Ebaõnnestub | Ebaõnnestub | `SyntaxError: expected ':'` peatab töövoo enne rakenduse käivitamist. | 
 | Käitusaegne viga | Ebaõnnestub | Ebaõnnestub | Süntaks on korras, kuid `Run application` sammus tekib `ZeroDivisionError`. | 
